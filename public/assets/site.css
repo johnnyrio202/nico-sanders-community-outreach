@@ -517,3 +517,15 @@ footer a{color:inherit}
 .faq-i{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px}
 .faq-i summary{cursor:pointer;font-weight:700}
 .faq-i p{margin-top:10px;line-height:1.6}
+
+/* year-end greeting: remove after Jan 1, 2027 */
+.season{background:var(--navy);color:#fff;text-align:center}
+.season .wrap{max-width:960px}
+.season h2{font-size:clamp(30px,4.2vw,48px);line-height:1.05;font-weight:800;margin:14px 0 18px}
+.season p{max-width:700px;margin:0 auto 16px}
+.season-days{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:30px 0}
+.season-days>div{border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:24px 18px}
+.season-days h3{font-size:24px}
+.season-days small{display:block;color:var(--gold);font-weight:700;margin:4px 0 10px}
+.season-days p{margin:0}
+.season-sign{margin-top:26px!important}
